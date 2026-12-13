@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mes dossiers d'apprentissage du chinois : vocabulaire, grammaire, culture, exercices et histoires.">
+  <title>Mes dossiers · 文件夹</title>
+  <link rel="preload" as="image" href="assets/fond.webp">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-home">
+
+  <!-- Arrière-plan : sol de hanzi (WebP + fallback PNG) -->
+  <picture class="bg">
+    <source srcset="assets/fond.webp" type="image/webp">
+    <img src="assets/fond.png" alt="" loading="eager" decoding="async" fetchpriority="high">
+  </picture>
+  <div class="scrim" aria-hidden="true"></div>
+
+  <main class="scene">
+    <header class="hero">
+      <p class="kicker">汉字 · apprentissage</p>
+      <h1>Mes dossiers</h1>
+      <p class="sub">Choisissez une boîte pour rejoindre un espace de pratique.</p>
+    </header>
+
+    <nav class="boxes" aria-label="Dossiers">
+      <a class="slot" href="dossier-1/">
+        <span class="box"><span class="face"><span class="hanzi">词汇</span><span class="title">Vocabulaire</span></span></span>
+        <span class="shadow" aria-hidden="true"></span>
+      </a>
+      <a class="slot" href="dossier-2/">
+        <span class="box"><span class="face"><span class="hanzi">语法</span><span class="title">Grammaire</span></span></span>
+        <span class="shadow" aria-hidden="true"></span>
+      </a>
+      <a class="slot" href="dossier-3/">
+        <span class="box"><span class="face"><span class="hanzi">文化</span><span class="title">Culture</span></span></span>
+        <span class="shadow" aria-hidden="true"></span>
+      </a>
+      <a class="slot" href="dossier-4/">
+        <span class="box"><span class="face"><span class="hanzi">练习</span><span class="title">Exercices</span></span></span>
+        <span class="shadow" aria-hidden="true"></span>
+      </a>
+      <a class="slot" href="dossier-5/">
+        <span class="box"><span class="face"><span class="hanzi">故事</span><span class="title">Histoires</span></span></span>
+        <span class="shadow" aria-hidden="true"></span>
+      </a>
+    </nav>
+
+    <p class="foot">5 dossiers · Pages statiques GitHub</p>
+  </main>
+
+</body>
+</html>
